@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional | Engenharia & Desenvolvimento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <div id="toast" class="glass-panel" aria-live="polite"></div>
+
+    <header class="glass-header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">Vit<span>Dev.</span></a>
+            <nav aria-label="Navegação principal">
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                    <li><a href="#experiencia" class="nav-link">Experiência</a></li>
+                    <li><a href="#linguagens" class="nav-link">Linguagens</a></li>
+                                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" aria-label="Alternar tema" class="glass-btn icon-btn">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg id="sun-icon" class="hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero section-padding reveal">
+            <div class="container hero-content">
+                <div class="hero-avatar glass-panel">
+                 <img src="teste.jpg" alt="Minha foto de perfil">
+            </div>
+                <h1 class="headline">Graduando em Ciência da Computação & <br>Dev Fullstack</h1>
+                <p class="subheadline">Sou um estudante de Ciência da Computação que trabalha de desenvolvimento fullstack, sempre buscando aprimorar minhas habilidades.</p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn btn-primary glass-btn">Ver Projetos</a>
+                    <a href="#" class="btn btn-secondary glass-btn">Baixar CV</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="sobre-grid">
+                    <div class="sobre-text glass-panel">
+                        <p>Olá, me chamo Vicenzo, tenho 21 anos e estou no 7º semestre de Ciência da Computação na Universidade Franciscana (UFN). Sou apaixonado por tecnologia e por entender como as engrenagens do software funcionam, desde a lógica de baixo nível até a interface com o usuário.</p>
+
+                        <p>Com uma base técnica sólida e bastante experiência prática na área, tenho facilidade em transitar entre diferentes ecossistemas no desenvolvimento Fullstack. Minha stack de ferramentas inclui tecnologias como Java, React, Node.js, C e Python, o que me garante grande flexibilidade para construir soluções completas, escaláveis e eficientes.</p>
+
+                        
+                    </div>
+                    <div class="sobre-metrics">
+                        <div class="metric-card glass-panel">
+                            <h3>7/8</h3>
+                            <p>Semestre da Faculdade</p>
+                        </div>
+                        <div class="metric-card glass-panel">
+                            <h3>5 anos</h3>
+                            <p>Experiência na Área</p>
+                        </div>
+                        <div class="metric-card glass-panel">
+                            <h3>10+</h3>
+                            <p>Projetos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projetos section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Projetos em Destaque</h2>
+                
+                <div class="projects-controls glass-panel">
+                    <input type="text" id="search-projects" placeholder="Buscar projetos de desenvolvimento..." class="glass-input">
+                    <div class="filter-tags">
+                        <button class="filter-btn active" data-filter="all">Todos</button>
+                        <button class="filter-btn" data-filter="backend">Back-end</button>
+                        <button class="filter-btn" data-filter="frontend">Front-end</button>
+                        <button class="filter-btn" data-filter="dados">Dados & IA</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="experiencia section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Experiência & Formação</h2>
+                <div class="timeline">
+                    <div class="timeline-item glass-panel accordion">
+                        <div class="accordion-header">
+                            <div>
+                                <h3>Desenvolvedor Fullstack</h3>
+                                <span class="timeline-date">2021 - Presente | Projetos Acadêmicos e Pessoais</span>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="accordion-icon"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Experiência no desenvolvimento de aplicações web completas, atuando no front-end e back-end. Trabalho com Java, React, Python, Node.js, JavaScript, TypeScript, SQL e consumo/criação de APIs REST.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item glass-panel accordion">
+                        <div class="accordion-header">
+                            <div>
+                                <h3>Graduação em Ciência da Computação</h3>
+                                <span class="timeline-date">7º semestre | Universidade Franciscana (UFN)</span>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="accordion-icon"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Atualmente cursando o 7º semestre, com foco em engenharia de software, estruturas de dados, banco de dados e desenvolvimento fullstack com práticas modernas de versionamento e testes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="linguagens" class="linguagens section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Linguagens</h2>
+                <p class="languages-subtitle">Principais tecnologias que utilizo no desenvolvimento fullstack.</p>
+                <div class="languages-grid">
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="Logo C"><h3>C</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="Logo CSS3"><h3>CSS</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Logo Git"><h3>Git</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="Logo HTML5"><h3>HTML</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Logo Java"><h3>Java</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="Logo JavaScript"><h3>JavaScript</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Logo MySQL"><h3>MySQL</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Logo Next.js"><h3>Next.js</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Logo Node.js"><h3>Node.js</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="Logo PostgreSQL"><h3>PostgreSQL</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Logo Python"><h3>Python</h3></div>
+                    <div class="language-card glass-panel"><img class="language-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="Logo React"><h3>React</h3></div>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="contato section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Vamos Conversar</h2>
+                <div class="contato-grid">
+                    <div class="contato-info glass-panel">
+                        <h3>Entre em contato</h3>
+                        <p>Aberto a oportunidades como desenvolvedor fullstack, criando aplicações web completas com foco em front-end moderno, APIs escaláveis e boas práticas de arquitetura.</p>
+                        
+                        <div class="email-box">
+                            <span id="user-email">vicenzo.milanesi@ufn.edu.br</span>
+                            <button id="copy-email" class="glass-btn" aria-label="Copiar email">Copiar</button>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn" class="glass-btn icon-btn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                            <a href="#" aria-label="GitHub" class="glass-btn icon-btn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                        </div>
+                    </div>
+                    
+                    <form id="contact-form" class="glass-panel">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="glass-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" class="glass-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" class="glass-input" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary glass-btn w-100">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-content">
+            <div class="footer-links">
+                <a href="#inicio">Início</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <p>&copy; 2026 Vicenzo de Souza. Todos os direitos reservados.</p>
+            <button id="back-to-top" class="glass-btn icon-btn" aria-label="Voltar ao topo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+            </button>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal-content glass-panel">
+            <button class="close-modal icon-btn" aria-label="Fechar modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
